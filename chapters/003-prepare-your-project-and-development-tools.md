@@ -323,3 +323,7 @@ You are ready for Chapter 004 if you can create a project folder, explain what `
 - Keep custom CSS and JavaScript outside installed dependency folders.
 - Use a local server when browser modules or local requests require an HTTP origin.
 - Choose compatible versions and keep the manifest and lock file together.
+
+## References
+
+- [Bootstrap download and install](https://getbootstrap.com/docs/5.3/getting-started/download/)

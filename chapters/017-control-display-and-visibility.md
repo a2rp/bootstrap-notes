@@ -265,3 +265,7 @@ You are ready for Chapter 018 if you can explain the layout difference between `
 - `visually-hidden` can provide concise assistive context while remaining visually hidden.
 - Use `visually-hidden-focusable` for content such as a skip link that appears on focus.
 - Rearrange important content instead of hiding it when a responsive layout can solve the problem.
+
+## References
+
+- [Bootstrap display utilities](https://getbootstrap.com/docs/5.3/utilities/display/)

@@ -347,3 +347,7 @@ You are ready for Chapter 012 if you can decode a spacing utility, explain a res
 - Responsive variants apply from a named breakpoint upward.
 - Select semantic HTML before applying presentation utilities.
 - Use a named custom class for meaningful repeated patterns and avoid conflicting utilities.
+
+## References
+
+- [Bootstrap utilities API](https://getbootstrap.com/docs/5.3/utilities/api/)

@@ -353,3 +353,7 @@ You are ready for Chapter 023 if you can explain why custom CSS should be scoped
 - Use CSS variables for repeated theme values.
 - Inspect specificity and winning declarations before reaching for `!important`.
 - Preserve keyboard focus and test every interactive state after customization.
+
+## References
+
+- [Bootstrap customization overview](https://getbootstrap.com/docs/5.3/customize/overview/)

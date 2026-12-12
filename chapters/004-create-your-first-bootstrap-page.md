@@ -291,3 +291,7 @@ You are ready for Chapter 005 if you can create a valid HTML document, explain t
 - Use meaningful semantic elements and a clear heading hierarchy.
 - Bootstrap classes need the matching stylesheet to affect appearance.
 - Inspect the page at narrow and wide viewport sizes.
+
+## References
+
+- [Bootstrap starter template](https://getbootstrap.com/docs/5.3/getting-started/introduction/)

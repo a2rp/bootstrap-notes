@@ -242,3 +242,7 @@ You are ready for Chapter 021 if you can distinguish opacity, visibility, displa
 - Z-index is constrained by stacking contexts and can be defeated by clipping overflow.
 - Plan a small layer scale for headers, menus, and overlays.
 - Verify hidden states, keyboard focus, and component overlap at several widths.
+
+## References
+
+- [Bootstrap opacity utilities](https://getbootstrap.com/docs/5.3/utilities/opacity/)

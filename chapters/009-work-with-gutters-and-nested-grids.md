@@ -341,3 +341,7 @@ You are ready for Chapter 010 if you can choose a gutter, explain how a nested g
 - A nested grid divides the space inside its parent column.
 - Keep rows inside their intended layout wrapper and put content inside columns.
 - Use `g-0` only when flush edges are intentional, and add inner padding when content needs it.
+
+## References
+
+- [Bootstrap gutters](https://getbootstrap.com/docs/5.3/layout/gutters/)

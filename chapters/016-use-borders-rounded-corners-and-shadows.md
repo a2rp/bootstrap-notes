@@ -244,3 +244,7 @@ You are ready for Chapter 017 if you can choose between a border, rounded corner
 - Color and border alone should not communicate important status.
 - Keep visible keyboard focus indicators on interactive elements.
 - Use a small, consistent set of decoration patterns.
+
+## References
+
+- [Bootstrap borders](https://getbootstrap.com/docs/5.3/utilities/borders/)

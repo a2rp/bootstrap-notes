@@ -361,3 +361,7 @@ You are ready to continue if you can describe the mobile-first approach, explain
 - Use semantic HTML and let classes handle presentation.
 - Custom CSS complements Bootstrap when it expresses a project-specific need.
 - Keep versions compatible and test the result at more than one screen width.
+
+## References
+
+- [Bootstrap getting started](https://getbootstrap.com/docs/5.3/getting-started/introduction/)

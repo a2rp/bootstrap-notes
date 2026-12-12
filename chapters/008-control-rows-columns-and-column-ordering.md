@@ -314,3 +314,7 @@ You are ready for Chapter 009 if you can center a column with an offset or row j
 - Order utilities change visual order without changing DOM order.
 - Keep source order meaningful for keyboard and assistive navigation.
 - Use separate rows for separate layout groups and avoid empty spacer columns.
+
+## References
+
+- [Bootstrap grid system](https://getbootstrap.com/docs/5.3/layout/grid/)

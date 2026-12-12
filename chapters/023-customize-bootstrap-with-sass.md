@@ -400,3 +400,7 @@ You are ready for Chapter 024 if you can explain the Sass compile step, place va
 - Keep custom source in `.scss` files and regenerate output after changes.
 - Start with a full import before attempting selective component imports.
 - Test generated styles, theme contrast, and JavaScript-dependent components after customization.
+
+## References
+
+- [Bootstrap Sass customization](https://getbootstrap.com/docs/5.3/customize/sass/)

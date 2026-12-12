@@ -309,3 +309,7 @@ You are ready for Chapter 013 if you can distinguish semantic heading level from
 - Use logical start and end alignment for direction-aware layouts.
 - Preserve contrast and make truncated information available in full.
 - Use list elements for lists and test text wrapping at narrow widths.
+
+## References
+
+- [Bootstrap typography](https://getbootstrap.com/docs/5.3/content/typography/)

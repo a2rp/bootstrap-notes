@@ -303,3 +303,7 @@ You are ready for Chapter 002 if you can explain the difference between HTML mea
 - Responsive design adapts a page to different viewport widths while preserving usability.
 - Learn in small steps: inspect, predict, run, change, and practice.
 - Always pay attention to the version your project uses.
+
+## References
+
+- [Bootstrap getting started](https://getbootstrap.com/docs/5.3/getting-started/introduction/)

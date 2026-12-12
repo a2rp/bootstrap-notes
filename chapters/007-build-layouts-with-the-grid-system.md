@@ -403,3 +403,7 @@ You are ready for Chapter 008 if you can explain the 12-unit model, build a resp
 - Put columns directly inside rows and put content inside columns.
 - Use row column classes to control repeated card counts.
 - Add widths deliberately and check the total when planning a row.
+
+## References
+
+- [Bootstrap grid system](https://getbootstrap.com/docs/5.3/layout/grid/)

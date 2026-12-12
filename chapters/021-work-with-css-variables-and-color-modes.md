@@ -369,3 +369,7 @@ You are ready for Chapter 022 if you can define a reusable CSS custom property, 
 - Light and dark themes need contrast checks for every component and state.
 - Framework variable names and color mode support depend on the installed version.
 - CSS variables change at runtime; Sass variables are resolved during compilation.
+
+## References
+
+- [Bootstrap CSS variables](https://getbootstrap.com/docs/5.3/customize/css-variables/)

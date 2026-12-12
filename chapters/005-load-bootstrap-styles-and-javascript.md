@@ -332,3 +332,7 @@ You are ready for Chapter 006 if you can explain why CSS and JavaScript are sepa
 - Use one compatible Bootstrap version for both CSS and JavaScript.
 - Static components often need only CSS; interactive plugins need JavaScript.
 - Use browser developer tools to inspect failed requests, computed styles, and script errors.
+
+## References
+
+- [Bootstrap JavaScript](https://getbootstrap.com/docs/5.3/getting-started/javascript/)

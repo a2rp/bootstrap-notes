@@ -312,3 +312,7 @@ You are ready for Chapter 019 if you can distinguish the main and cross axes, us
 - `flex-wrap` and `gap-*` help controls adapt without overflow.
 - Growth, shrink, and auto margins help flexible toolbars.
 - Use flex for one-dimensional groups and the grid for structured page columns.
+
+## References
+
+- [Bootstrap flex utilities](https://getbootstrap.com/docs/5.3/utilities/flex/)

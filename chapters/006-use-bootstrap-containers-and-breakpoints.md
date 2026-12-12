@@ -287,3 +287,7 @@ You are ready for Chapter 007 if you can explain the difference between `.contai
 - Mobile-first classes begin with a base behavior and add changes at named widths.
 - An outer fluid region with an inner container creates a full-width background and aligned content.
 - Grid columns belong inside rows, which usually belong inside containers.
+
+## References
+
+- [Bootstrap containers](https://getbootstrap.com/docs/5.3/layout/containers/)

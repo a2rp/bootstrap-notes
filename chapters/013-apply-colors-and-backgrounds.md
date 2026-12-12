@@ -324,3 +324,7 @@ You are ready for Chapter 014 if you can choose a semantic color role, explain w
 - Opacity affects the entire element and its children.
 - Gradients are decorative and must retain readable contrast.
 - Use custom properties for repeated project colors and test customized themes.
+
+## References
+
+- [Bootstrap colors](https://getbootstrap.com/docs/5.3/utilities/colors/)

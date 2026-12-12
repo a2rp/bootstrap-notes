@@ -238,3 +238,7 @@ You are ready for Chapter 026 if you can explain the role of a baseline styleshe
 - Box sizing affects how width, padding, and borders combine.
 - Add project custom styles in your own stylesheet and inspect the cascade.
 - Preserve native semantics, form behavior, and visible keyboard focus.
+
+## References
+
+- [Bootstrap Reboot](https://getbootstrap.com/docs/5.3/content/reboot/)

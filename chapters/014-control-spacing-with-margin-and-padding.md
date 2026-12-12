@@ -315,3 +315,7 @@ You are ready for Chapter 015 if you can explain margin versus padding, decode a
 - Responsive spacing changes at named breakpoints.
 - Use `gap` for space between flex or grid items and padding for room inside a component.
 - Treat negative margins carefully and verify the actual result in the browser.
+
+## References
+
+- [Bootstrap spacing utilities](https://getbootstrap.com/docs/5.3/utilities/spacing/)

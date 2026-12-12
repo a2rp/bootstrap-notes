@@ -376,3 +376,7 @@ You are ready for Chapter 011 if you can plan a narrow layout first, choose a br
 - Responsive grid and utility classes can change width, spacing, or display.
 - Make images fluid and treat wide tables as a special case.
 - Test nearby widths and check content, overflow, keyboard access, and touch spacing.
+
+## References
+
+- [Bootstrap breakpoints](https://getbootstrap.com/docs/5.3/layout/breakpoints/)

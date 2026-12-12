@@ -267,3 +267,7 @@ You are ready for Chapter 020 if you can explain the difference between fixed an
 - Z-index works within stacking contexts and should be planned rather than guessed.
 - Overflow can create scrolling or clip content, focus rings, and menus.
 - Test positioned layouts at narrow widths and with keyboard focus.
+
+## References
+
+- [Bootstrap position utilities](https://getbootstrap.com/docs/5.3/utilities/position/)

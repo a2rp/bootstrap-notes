@@ -292,3 +292,7 @@ You are ready for Chapter 016 if you can explain the difference between percenta
 - `min-vh-100` allows a region to fill at least the viewport while still growing.
 - Max-width keeps content flexible on small screens and readable on large screens.
 - Avoid fixed heights that clip text or controls.
+
+## References
+
+- [Bootstrap sizing utilities](https://getbootstrap.com/docs/5.3/utilities/sizing/)

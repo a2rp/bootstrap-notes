@@ -295,3 +295,7 @@ You are ready for Chapter 025 if you can read a responsive class, explain how a 
 - Sass breakpoint changes affect generated containers, grid classes, and utilities.
 - Keep custom media queries synchronized with the framework configuration.
 - Prefer rearranging essential content over duplicating or hiding it.
+
+## References
+
+- [Bootstrap breakpoints](https://getbootstrap.com/docs/5.3/layout/breakpoints/)
