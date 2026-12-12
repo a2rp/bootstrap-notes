@@ -169,3 +169,7 @@ You are ready to continue when you can connect Scrollspy navigation to real sect
 - Configure the element that actually scrolls.
 - Account for fixed headers and dynamically added content.
 - Test links, scrolling, keyboard use, and active-state contrast.
+
+## References
+
+- [Bootstrap ScrollSpy](https://getbootstrap.com/docs/5.3/components/scrollspy/)

@@ -260,3 +260,7 @@ You are ready to move on when you can solve these patterns without copying and e
 - Connect labels, errors, panels, and progress descriptions.
 - Load JavaScript for interactive components.
 - Verify with keyboard, realistic content, and narrow viewport testing.
+
+## References
+
+- [Bootstrap documentation](https://getbootstrap.com/docs/5.3/)

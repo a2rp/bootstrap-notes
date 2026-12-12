@@ -201,3 +201,7 @@ The word “Available” and the supporting sentence communicate the state. The 
 - Use responsive image sizing and inspect crops.
 - Keep actions usable on narrow screens.
 - Test real text, keyboard focus, contrast, and zoom.
+
+## References
+
+- [Bootstrap cards](https://getbootstrap.com/docs/5.3/components/card/)

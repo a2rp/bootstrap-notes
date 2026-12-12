@@ -164,3 +164,7 @@ You are ready to continue when you can decide whether a message belongs in a toa
 - Keep important errors persistent and actionable.
 - Use polite live status for routine confirmations.
 - Avoid premature auto-hide and test placement and dismissal.
+
+## References
+
+- [Bootstrap toasts](https://getbootstrap.com/docs/5.3/components/toasts/)

@@ -151,3 +151,7 @@ You are ready to continue when you can isolate a Bootstrap issue, inspect the br
 - Check the bundle, version, data attributes, and IDs for inactive plugins.
 - Find the real source of overflow rather than clipping it.
 - Reduce complex failures to a minimal reproduction.
+
+## References
+
+- [Bootstrap getting started](https://getbootstrap.com/docs/5.3/getting-started/introduction/)

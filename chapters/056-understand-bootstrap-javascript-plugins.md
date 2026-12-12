@@ -173,3 +173,7 @@ You are ready to continue when you can explain the difference between Bootstrap 
 - JavaScript instances allow configuration, methods, and event handling.
 - Initialize opt-in plugins after the elements and bundle exist.
 - Keep versions aligned and manage dynamic component instances.
+
+## References
+
+- [Bootstrap JavaScript](https://getbootstrap.com/docs/5.3/getting-started/javascript/)

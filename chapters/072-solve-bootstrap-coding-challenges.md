@@ -226,3 +226,7 @@ You are ready to continue when you can adapt the examples to a new page without 
 - Interactive plugins need matching JavaScript and target IDs.
 - Expose state with labels and ARIA relationships.
 - Test real destinations, keyboard flow, and narrow screens.
+
+## References
+
+- [Bootstrap documentation](https://getbootstrap.com/docs/5.3/)

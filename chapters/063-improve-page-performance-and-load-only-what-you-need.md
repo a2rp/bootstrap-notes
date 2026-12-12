@@ -144,3 +144,7 @@ You are ready to continue when you can identify the assets a page needs and meas
 - Optimize images and fonts, and load offscreen media responsibly.
 - Preserve classes used dynamically.
 - Verify production caching and repeat functional tests.
+
+## References
+
+- [Bootstrap download options](https://getbootstrap.com/docs/5.3/getting-started/download/)

@@ -184,3 +184,7 @@ You have reached the end of this learning path. Before calling a project finishe
 - Build one complete capstone and verify its real interactions.
 - Record decisions and bugs so future projects improve.
 - Keep practicing by explaining, adapting, and testing Bootstrap patterns.
+
+## References
+
+- [Bootstrap documentation](https://getbootstrap.com/docs/5.3/)

@@ -333,3 +333,7 @@ The grid stacks plans on small screens and places them side by side from medium 
 - Keep the navbar collapse script loaded and targets matched.
 - Add page-specific styles only where Bootstrap utilities are not enough.
 - Test the full page across sizes and interaction modes.
+
+## References
+
+- [Bootstrap grid system](https://getbootstrap.com/docs/5.3/layout/grid/)

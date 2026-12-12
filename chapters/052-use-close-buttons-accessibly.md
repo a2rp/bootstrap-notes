@@ -162,3 +162,7 @@ You are ready to continue when you can add a named close control and connect it 
 - Match the dismissal value to the alert, modal, or offcanvas.
 - Use `type="button"` to avoid unintended form submission.
 - Check contrast, focus, and that a clear exit remains available.
+
+## References
+
+- [Bootstrap close button](https://getbootstrap.com/docs/5.3/components/close-button/)

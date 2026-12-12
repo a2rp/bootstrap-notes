@@ -201,3 +201,7 @@ You are ready to continue when you can choose a supported plugin method and sele
 - Cancel only supported, cancelable events.
 - Register handlers once and clean them up when needed.
 - Use public APIs and assign dynamic text safely.
+
+## References
+
+- [Bootstrap JavaScript API](https://getbootstrap.com/docs/5.3/getting-started/javascript/)

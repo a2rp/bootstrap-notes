@@ -170,3 +170,7 @@ You are ready to continue when you can distinguish decorative skeleton shapes fr
 - Provide concise status text and mark busy regions appropriately.
 - Replace the skeleton on success and failure.
 - Keep motion subtle and match the final layout dimensions.
+
+## References
+
+- [Bootstrap placeholders](https://getbootstrap.com/docs/5.3/components/placeholders/)

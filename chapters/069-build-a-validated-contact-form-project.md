@@ -246,3 +246,7 @@ The browser constraint blocks values outside the length range and the visible in
 - Associate help and errors with their controls.
 - Tell users honestly whether the form was sent or only checked locally.
 - Validate and process values on a server in a real application.
+
+## References
+
+- [Bootstrap forms and validation](https://getbootstrap.com/docs/5.3/forms/validation/)

@@ -162,3 +162,7 @@ You are ready to move to the study plan when you can explain each answer in your
 - Forms need labels, useful feedback, and server-side validation.
 - Accessibility requires meaningful semantics, names, focus, and state.
 - Troubleshoot with browser evidence and test complete tasks.
+
+## References
+
+- [Bootstrap documentation](https://getbootstrap.com/docs/5.3/)

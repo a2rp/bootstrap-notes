@@ -150,3 +150,7 @@ You are ready to continue when you can test the page near its breakpoints, with 
 - Check layout and interaction, not screenshots alone.
 - Use emulation and real devices where appropriate.
 - Keep test steps repeatable and record findings.
+
+## References
+
+- [Bootstrap responsive breakpoints](https://getbootstrap.com/docs/5.3/layout/breakpoints/)

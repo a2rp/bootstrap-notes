@@ -338,3 +338,7 @@ The headings and IDs are unique. Each button targets its panel, and the first pa
 - Use semantic sections and responsive grid layouts.
 - Validate forms accessibly and describe the actual submission behavior.
 - Test navigation and form flows across all pages before delivery.
+
+## References
+
+- [Bootstrap getting started](https://getbootstrap.com/docs/5.3/getting-started/introduction/)

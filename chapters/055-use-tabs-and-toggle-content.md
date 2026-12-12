@@ -188,3 +188,7 @@ You are ready to continue when you can explain why a styled navigation link is n
 - Use buttons and connect tabs and panels with IDs and ARIA attributes.
 - Keep active, selected, and focus states synchronized.
 - Test keyboard navigation and narrow-screen layout.
+
+## References
+
+- [Bootstrap navs and tabs](https://getbootstrap.com/docs/5.3/components/navs-tabs/)

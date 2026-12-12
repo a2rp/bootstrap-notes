@@ -185,3 +185,7 @@ You are ready to continue when you can evaluate a Bootstrap page for semantics, 
 - Expose dynamic state and relationships accurately.
 - Communicate status without relying on color alone.
 - Test real interactions manually as well as with automated checks.
+
+## References
+
+- [Bootstrap accessibility](https://getbootstrap.com/docs/5.3/getting-started/accessibility/)

@@ -159,3 +159,7 @@ You are ready to continue when you can decide whether an icon is decorative or m
 - Give icon-only controls a purpose-based accessible name.
 - Pair meaningful status icons with text and do not rely on color alone.
 - Check alignment, focus, direction, contrast, and asset size.
+
+## References
+
+- [Bootstrap Icons](https://icons.getbootstrap.com/)

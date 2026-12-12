@@ -286,3 +286,7 @@ The message explains the empty state and gives a next action. In a real app, mak
 - Tables need captions and correct header relationships.
 - Progress and badges should communicate state beyond color.
 - Test collapse, focus, overflow, and empty states.
+
+## References
+
+- [Bootstrap components](https://getbootstrap.com/docs/5.3/components/)

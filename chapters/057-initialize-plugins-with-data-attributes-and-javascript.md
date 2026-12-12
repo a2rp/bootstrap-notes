@@ -170,3 +170,7 @@ You are ready to continue when you can choose declarative attributes or JavaScri
 - Initialize opt-in plugins only after the bundle and elements are available.
 - Reuse or retrieve instances and clean them up when elements are removed.
 - Keep selectors and user-provided content safe.
+
+## References
+
+- [Bootstrap JavaScript](https://getbootstrap.com/docs/5.3/getting-started/javascript/)

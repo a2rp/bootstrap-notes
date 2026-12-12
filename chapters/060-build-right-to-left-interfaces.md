@@ -169,3 +169,7 @@ You are ready to continue when you can set direction at the document level, use 
 - Load the matching right-to-left CSS build.
 - Prefer logical start and end spacing.
 - Isolate mixed-direction text and test all controls.
+
+## References
+
+- [Bootstrap RTL](https://getbootstrap.com/docs/5.3/getting-started/rtl/)

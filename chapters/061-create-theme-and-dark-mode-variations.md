@@ -209,3 +209,7 @@ You are ready to continue when you can apply a color mode, define theme-aware cu
 - Use semantic variables and test custom color combinations.
 - Keep the theme switch state synchronized with the page.
 - Test every interactive state in each supported mode.
+
+## References
+
+- [Bootstrap color modes](https://getbootstrap.com/docs/5.3/customize/color-modes/)
