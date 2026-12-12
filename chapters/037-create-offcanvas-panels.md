@@ -188,3 +188,7 @@ You are ready to continue when you can explain what belongs in an offcanvas, con
 - Choose a start or end placement that fits the interface.
 - Give the panel a name and provide a clear close control.
 - Test keyboard access, focus, and small viewport behavior.
+
+## References
+
+- [Bootstrap offcanvas](https://getbootstrap.com/docs/5.3/components/offcanvas/)

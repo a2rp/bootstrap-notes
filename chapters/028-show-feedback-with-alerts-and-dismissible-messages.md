@@ -230,3 +230,7 @@ You are ready for Chapter 029 if you can choose between an alert and a status ro
 - Dismissible alerts need the JavaScript plugin and an accessible close label.
 - Keep important messages available long enough to read and act on.
 - Put field-level validation feedback next to the relevant control.
+
+## References
+
+- [Bootstrap alerts](https://getbootstrap.com/docs/5.3/components/alerts/)

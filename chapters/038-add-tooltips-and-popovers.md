@@ -177,3 +177,7 @@ You are ready to continue when you can distinguish a tooltip from a popover, ini
 - Use real focusable controls as triggers.
 - Keep essential information outside overlays.
 - Test keyboard, touch, placement, and accessible names.
+
+## References
+
+- [Bootstrap tooltips](https://getbootstrap.com/docs/5.3/components/tooltips/)

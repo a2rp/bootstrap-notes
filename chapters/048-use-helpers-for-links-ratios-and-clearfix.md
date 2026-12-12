@@ -183,3 +183,7 @@ You are ready to continue when you can choose the correct helper for a focused t
 - Ratio helpers keep media dimensions consistent.
 - Clearfix contains floats, while grid and flexbox handle page layout.
 - Preserve access to visually hidden or truncated information.
+
+## References
+
+- [Bootstrap helpers](https://getbootstrap.com/docs/5.3/helpers/clearfix/)

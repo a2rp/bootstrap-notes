@@ -194,3 +194,7 @@ You are ready to continue when you can choose the correct list item element for 
 - Use `aria-current` for the current page and native `disabled` for buttons.
 - Badges should provide understandable text, not color alone.
 - Test focus and responsive behavior.
+
+## References
+
+- [Bootstrap list group](https://getbootstrap.com/docs/5.3/components/list-group/)

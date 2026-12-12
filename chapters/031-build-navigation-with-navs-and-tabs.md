@@ -289,3 +289,7 @@ You are ready for Chapter 032 if you can distinguish navigation from tabs, mark 
 - A tab widget needs JavaScript, accessible relationships, and keyboard behavior.
 - Use tabs for a few closely related panels, not for all content or separate pages.
 - Verify active state, target IDs, panel labels, and focus behavior.
+
+## References
+
+- [Bootstrap navs and tabs](https://getbootstrap.com/docs/5.3/components/navs-tabs/)

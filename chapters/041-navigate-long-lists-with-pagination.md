@@ -190,3 +190,7 @@ You are ready to continue when you can identify current, previous, next, and una
 - Use a named navigation landmark and `aria-current` for the current page.
 - Link to real page destinations and disable unavailable controls.
 - Keep mobile pagination compact and provide page context.
+
+## References
+
+- [Bootstrap pagination](https://getbootstrap.com/docs/5.3/components/pagination/)

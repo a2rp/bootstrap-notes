@@ -217,3 +217,7 @@ You are ready to continue when you can use the grid to create a form that stacks
 - Keep labels and controls associated at every breakpoint.
 - Preserve logical DOM and keyboard order.
 - Test real values, long messages, and zoom.
+
+## References
+
+- [Bootstrap form layout](https://getbootstrap.com/docs/5.3/forms/layout/)

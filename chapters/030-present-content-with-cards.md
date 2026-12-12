@@ -308,3 +308,7 @@ You are ready for Chapter 031 if you can build a card with a useful semantic wra
 - Use a grid for responsive card collections and `h-100` for equal-height cards in a row.
 - Keep links and buttons separate, and make each action label specific.
 - Use cards when grouping helps, not for every section on a page.
+
+## References
+
+- [Bootstrap cards](https://getbootstrap.com/docs/5.3/components/card/)

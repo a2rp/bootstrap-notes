@@ -194,3 +194,7 @@ You are ready to continue when you can explain the difference between an action 
 - The Bootstrap JavaScript plugin powers opening and dismissal.
 - Split buttons need clearly distinct actions and a named toggle.
 - Test keyboard, touch, focus visibility, and narrow viewport placement.
+
+## References
+
+- [Bootstrap dropdowns](https://getbootstrap.com/docs/5.3/components/dropdowns/)

@@ -174,3 +174,7 @@ You are ready to continue when you can select a suitable ratio, make media respo
 - Video should have controls, captions, and useful fallback content.
 - Audio needs a transcript when it conveys meaningful spoken content.
 - Avoid autoplay and test controls at narrow sizes.
+
+## References
+
+- [Bootstrap ratio helper](https://getbootstrap.com/docs/5.3/helpers/ratio/)

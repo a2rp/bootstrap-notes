@@ -199,3 +199,7 @@ You are ready to continue when you can connect a trigger to a named dialog, buil
 - Give the dialog an accessible name through its title.
 - Use buttons with the correct type inside forms.
 - Test focus movement, keyboard access, dismissal, and small screens.
+
+## References
+
+- [Bootstrap modal](https://getbootstrap.com/docs/5.3/components/modal/)

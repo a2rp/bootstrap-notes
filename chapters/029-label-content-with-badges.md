@@ -239,3 +239,7 @@ You are ready for Chapter 030 if you can use a badge for concise metadata, expla
 - Use a link for navigation and a button for an action.
 - Keep badge labels concise and check contrast.
 - Avoid making color the only way to understand status.
+
+## References
+
+- [Bootstrap badges](https://getbootstrap.com/docs/5.3/components/badge/)

@@ -209,3 +209,7 @@ You are ready to continue when you can build a semantic table, style it for scan
 - Use captions, header cells, and scope to explain the data.
 - Apply striping and hover only when they improve scanning.
 - Wrap wide tables responsively and preserve access to all values.
+
+## References
+
+- [Bootstrap tables](https://getbootstrap.com/docs/5.3/content/tables/)

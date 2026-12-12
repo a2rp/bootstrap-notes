@@ -254,3 +254,7 @@ You are ready to continue when you can choose suitable controls, connect labels,
 - Use checkboxes for multiple choices and radios for one choice.
 - Group related controls with fieldsets and legends.
 - Browser checks help users, but server-side validation is still required.
+
+## References
+
+- [Bootstrap forms](https://getbootstrap.com/docs/5.3/forms/overview/)

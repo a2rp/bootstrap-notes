@@ -176,3 +176,7 @@ You are ready to continue when you can distinguish measured progress from an ind
 - Keep width, current value, and range synchronized.
 - Use indeterminate feedback when no numeric value is known.
 - Explain status with text and announce meaningful updates.
+
+## References
+
+- [Bootstrap progress](https://getbootstrap.com/docs/5.3/components/progress/)

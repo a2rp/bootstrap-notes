@@ -151,3 +151,7 @@ You are ready to continue when you can build a breadcrumb from the site hierarch
 - Parent items link to real destinations.
 - Mark the current page with `aria-current="page"`.
 - Keep the trail concise and responsive.
+
+## References
+
+- [Bootstrap breadcrumbs](https://getbootstrap.com/docs/5.3/components/breadcrumb/)

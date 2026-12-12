@@ -259,3 +259,7 @@ You are ready for Chapter 028 if you can build a named button group, distinguish
 - Use fieldset and legend for related form choices.
 - Radio inputs with the same name make a single-choice group; checkboxes allow multiple choices.
 - Keep toggle state synchronized and test keyboard access.
+
+## References
+
+- [Bootstrap button groups](https://getbootstrap.com/docs/5.3/components/button-group/)

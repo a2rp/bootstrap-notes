@@ -208,3 +208,7 @@ You are ready to continue when you can show a useful error after an attempted su
 - `.is-invalid` can show a known field-level error.
 - Associate error text with the control and explain a fix.
 - Server-side validation remains essential.
+
+## References
+
+- [Bootstrap validation](https://getbootstrap.com/docs/5.3/forms/validation/)

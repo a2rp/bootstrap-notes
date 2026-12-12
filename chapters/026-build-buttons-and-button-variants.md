@@ -296,3 +296,7 @@ You are ready for Chapter 027 if you can choose the correct HTML element and typ
 - Use the actual disabled state rather than opacity alone.
 - Keep toggle state and `aria-pressed` synchronized.
 - Make labels specific, maintain action hierarchy, and keep focus visible.
+
+## References
+
+- [Bootstrap buttons](https://getbootstrap.com/docs/5.3/components/buttons/)

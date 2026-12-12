@@ -225,3 +225,7 @@ You are ready to continue when you can create a carousel with correctly targeted
 - Previous, next, and indicator controls target the carousel ID.
 - Name icon-only controls and provide useful image alternatives.
 - Prefer manual movement or provide pause control for automatic cycling.
+
+## References
+
+- [Bootstrap carousel](https://getbootstrap.com/docs/5.3/components/carousel/)

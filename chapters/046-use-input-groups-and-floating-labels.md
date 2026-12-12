@@ -183,3 +183,7 @@ You are ready to continue when you can add contextual text or actions beside a f
 - Floating labels still require a real label and placeholder attribute.
 - Use explicit button types and connect help text accessibly.
 - Test narrow layouts, validation messages, and focus behavior.
+
+## References
+
+- [Bootstrap input group](https://getbootstrap.com/docs/5.3/forms/input-group/)

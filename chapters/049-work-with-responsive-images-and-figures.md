@@ -184,3 +184,7 @@ You are ready to continue when you can make an image responsive, choose appropri
 - Pair standalone content with `figure` and `figcaption`.
 - Use object-fit and responsive sources deliberately.
 - Reserve space and lazy load only images that are not immediately needed.
+
+## References
+
+- [Bootstrap images](https://getbootstrap.com/docs/5.3/content/images/)

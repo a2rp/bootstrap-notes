@@ -268,3 +268,7 @@ You are ready for Chapter 033 if you can create a responsive navbar, connect its
 - The toggler needs a matching target and ID, accessible label, and correct state.
 - Bootstrap JavaScript powers the collapse behavior.
 - Test mobile access, current-page state, color contrast, and keyboard interaction.
+
+## References
+
+- [Bootstrap navbar](https://getbootstrap.com/docs/5.3/components/navbar/)

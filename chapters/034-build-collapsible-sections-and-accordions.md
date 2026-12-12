@@ -228,3 +228,7 @@ You are ready to continue when you can build a collapse panel, explain how `data
 - `data-bs-parent` makes panels in a group close each other.
 - Match IDs, selectors, ARIA relationships, and initial states.
 - Use semantic headings and test keyboard interaction.
+
+## References
+
+- [Bootstrap accordion](https://getbootstrap.com/docs/5.3/components/accordion/)
